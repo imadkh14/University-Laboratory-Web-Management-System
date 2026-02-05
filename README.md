@@ -1,132 +1,128 @@
 # LabApp
 
-Application de gestion de laboratoire développée en PHP avec architecture MVC.
+Laboratory management application developed in PHP with MVC architecture.
 
-## 📋 Prérequis
+## Prerequisites
 
-- PHP 7.4 ou supérieur
-- MySQL 5.7 ou supérieur
-- Composer (gestionnaire de dépendances)
-- Serveur web (Apache/Nginx) ou PHP built-in server
+- PHP 7.4 or higher
+- phpMyAdmin
+- Composer (dependency manager)
+- Web server (Apache/Nginx) or PHP built-in server
 
-## 🚀 Installation
+## Installation
 
-### 1. Cloner le projet
+### 1. Clone the project
 
 ```bash
-git clone https://github.com/VOTRE_USERNAME/LabApp.git
+git clone https://github.com/YOUR_USERNAME/LabApp.git
 cd LabApp
 ```
 
-### 2. Installer les dépendances
+### 2. Install dependencies
 
 ```bash
 composer install
 ```
 
-### 3. Configuration de la base de données
+### 3. Database configuration
 
-1. Copiez le fichier de configuration exemple :
+1. Copy the example configuration file:
 
    ```bash
    cp config/config.example.php config/config.php
    ```
 
-2. Modifiez `config/config.php` avec vos identifiants de base de données :
+2. Edit `config/config.php` with your database credentials:
 
    ```php
    define('DB_HOST', 'localhost');
-   define('DB_NAME', 'votre_base_de_donnees');
-   define('DB_USER', 'votre_utilisateur');
-   define('DB_PASS', 'votre_mot_de_passe');
+   define('DB_NAME', 'your_database_name');
+   define('DB_USER', 'your_username');
+   define('DB_PASS', 'your_password');
    ```
 
-3. Créez la base de données (si elle n'existe pas déjà)
+3. Create the database (if it doesn't exist yet)
    ```sql
-   CREATE DATABASE votre_base_de_donnees CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   CREATE DATABASE your_database_name CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
    ```
 
-### 4. Lancer l'application
+### 4. Run the application
 
-**Option 1: Serveur PHP intégré**
+**Option 1: PHP built-in server**
 
 ```bash
 php -S localhost:8000 -t public
 ```
 
-**Option 2: Avec XAMPP/WAMP**
+**Option 2: With XAMPP/WAMP**
 
-- Placez le projet dans le dossier `htdocs` ou `www`
-- Accédez à `http://localhost/LabApp/public`
+- Place the project in the `htdocs` or `www` folder
+- Access `http://localhost/LabApp/public`
 
-## 📁 Structure du projet
+## Project structure
 
 ```
 LabApp/
 ├── App/
-│   ├── controllers/     # Contrôleurs de l'application
-│   ├── models/          # Modèles de données
-│   ├── views/           # Vues et templates
-│   └── services/        # Services métier
+│   ├── controllers/     # Application controllers
+│   ├── models/          # Data models
+│   ├── views/           # Views and templates
+│   └── services/        # Business services
 ├── config/
-│   ├── config.php       # Configuration (non versionné)
-│   ├── config.example.php # Template de configuration
-│   └── database.php     # Configuration base de données
+│   ├── config.php       # Configuration (not versioned)
+│   ├── config.example.php # Configuration template
+│   └── database.php     # Database configuration
 ├── public/
-│   ├── index.php        # Point d'entrée
-│   └── assets/          # Fichiers statiques (CSS, JS, images)
+│   ├── index.php        # Entry point
+│   └── assets/          # Static files (CSS, JS, images)
 ├── src/
-│   └── Router.php       # Système de routage
-├── vendor/              # Dépendances Composer
+│   └── Router.php       # Routing system
+├── vendor/              # Composer dependencies
 ├── .gitignore
 ├── composer.json
 └── README.md
 ```
 
-## 🔒 Sécurité
+## Security
 
-⚠️ **IMPORTANT** : Ne jamais pousser le fichier `config/config.php` sur GitHub car il contient des informations sensibles.
+**IMPORTANT**: Never push the `config/config.php` file to GitHub as it contains sensitive information.
 
-Les fichiers suivants sont exclus du versioning :
+The following files are excluded from version control:
 
 - `config/config.php`
-- `.env` et `.env.local`
+- `.env` and `.env.local`
 - `vendor/`
 - `public/assets/uploads/`
 - `public/assets/backups/`
 
-## 🛠️ Fonctionnalités
+## Features
 
-- Gestion des actualités
-- Gestion des événements
-- Gestion des équipements et réservations
-- Gestion des projets
-- Gestion des publications
-- Gestion des membres et équipes
-- Système de notifications
-- Dashboard administrateur
-- Génération de rapports PDF
+- News management
+- Event management
+- Equipment and reservation management
+- Project management
+- Publication management
+- Member and team management
+- Notification system
+- Admin dashboard
+- PDF report generation
 
-## 📚 Technologies utilisées
+## Technologies used
 
-- **Backend**: PHP (Architecture MVC)
-- **Base de données**: MySQL
+- **Backend**: PHP (MVC Architecture)
+- **Database**: phpMyAdmin
 - **Frontend**: HTML, CSS, JavaScript
 - **PDF**: DomPDF
-- **Dépendances**: Composer
+- **Dependencies**: Composer
 
-## 👥 Contribution
+## Contributing
 
-Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
+Contributions are welcome! Feel free to open an issue or pull request.
 
-## 📝 Licence
+## Contact
 
-Ce projet est sous licence [MIT](LICENSE).
-
-## 📧 Contact
-
-Pour toute question, contactez [votre-email@exemple.com]
+For any questions, contact:mi_khiali@esi.dz
 
 ---
 
-**Développé avec ❤️ pour la gestion de laboratoire**
+**Developed for laboratory management**
