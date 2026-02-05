@@ -1,0 +1,46 @@
+# Configuration files with sensitive data
+config.php
+.env
+.env.local
+
+# Database credentials
+**/database.php
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Cache and temporary files
+cache/
+tmp/
+temp/
+
+# Vendor dependencies (Composer)
+vendor/
+composer.lock
+
+# Node modules (npm)
+node_modules/
+package-lock.json
+
+# Uploaded files and backups
+public/assets/uploads/*
+!public/assets/uploads/.gitkeep
+public/assets/backups/*
+!public/assets/backups/.gitkeep
+
+# Build files
+dist/
+build/
